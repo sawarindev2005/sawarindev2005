@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="418" viewBox="0 0 830 418" role="img" aria-label="Tech stack">
+<g transform="translate(0,0)">
+  <rect width="407" height="142" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="20" y="33" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">Languages</text>
+  <g transform="translate(20,52)">
+    <rect width="102" height="30" rx="8" fill="#1b3556" stroke="#2c5282"/>
+    <text x="51" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#7db7ff">JavaScript</text>
+  </g>
+  <g transform="translate(132,52)">
+    <rect width="50" height="30" rx="8" fill="#1b3556" stroke="#2c5282"/>
+    <text x="25" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#7db7ff">SQL</text>
+  </g>
+  <g transform="translate(192,52)">
+    <rect width="58" height="30" rx="8" fill="#1b3556" stroke="#2c5282"/>
+    <text x="29" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#7db7ff">Java</text>
+  </g>
+  <g transform="translate(260,52)">
+    <rect width="72" height="30" rx="8" fill="#1b3556" stroke="#2c5282"/>
+    <text x="36" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#7db7ff">Python</text>
+  </g>
+  <g transform="translate(342,52)">
+    <rect width="35" height="30" rx="8" fill="#1b3556" stroke="#2c5282"/>
+    <text x="17.5" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#7db7ff">C</text>
+  </g>
+</g>
+<g transform="translate(423,0)">
+  <rect width="407" height="142" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="20" y="33" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">Backend</text>
+  <g transform="translate(20,52)">
+    <rect width="80" height="30" rx="8" fill="#33265e" stroke="#4b3a8a"/>
+    <text x="40" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#c0a5ff">Node.js</text>
+  </g>
+  <g transform="translate(110,52)">
+    <rect width="102" height="30" rx="8" fill="#33265e" stroke="#4b3a8a"/>
+    <text x="51" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#c0a5ff">Express.js</text>
+  </g>
+  <g transform="translate(222,52)">
+    <rect width="87" height="30" rx="8" fill="#33265e" stroke="#4b3a8a"/>
+    <text x="43.5" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#c0a5ff">REST API</text>
+  </g>
+  <g transform="translate(319,52)">
+    <rect width="50" height="30" rx="8" fill="#33265e" stroke="#4b3a8a"/>
+    <text x="25" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#c0a5ff">JWT</text>
+  </g>
+  <g transform="translate(20,92)">
+    <rect width="72" height="30" rx="8" fill="#33265e" stroke="#4b3a8a"/>
+    <text x="36" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#c0a5ff">bcrypt</text>
+  </g>
+  <g transform="translate(102,92)">
+    <rect width="169" height="30" rx="8" fill="#33265e" stroke="#4b3a8a"/>
+    <text x="84.5" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#c0a5ff">Spring Boot (basic)</text>
+  </g>
+</g>
+<g transform="translate(0,158)">
+  <rect width="407" height="142" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="20" y="33" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">Frontend</text>
+  <g transform="translate(20,52)">
+    <rect width="65" height="30" rx="8" fill="#123c3a" stroke="#1d5a56"/>
+    <text x="32.5" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6fe0cf">React</text>
+  </g>
+  <g transform="translate(95,52)">
+    <rect width="80" height="30" rx="8" fill="#123c3a" stroke="#1d5a56"/>
+    <text x="40" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6fe0cf">Next.js</text>
+  </g>
+  <g transform="translate(185,52)">
+    <rect width="58" height="30" rx="8" fill="#123c3a" stroke="#1d5a56"/>
+    <text x="29" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6fe0cf">Vite</text>
+  </g>
+  <g transform="translate(253,52)">
+    <rect width="117" height="30" rx="8" fill="#123c3a" stroke="#1d5a56"/>
+    <text x="58.5" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6fe0cf">Tailwind CSS</text>
+  </g>
+  <g transform="translate(20,92)">
+    <rect width="65" height="30" rx="8" fill="#123c3a" stroke="#1d5a56"/>
+    <text x="32.5" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6fe0cf">HTML5</text>
+  </g>
+  <g transform="translate(95,92)">
+    <rect width="58" height="30" rx="8" fill="#123c3a" stroke="#1d5a56"/>
+    <text x="29" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6fe0cf">CSS3</text>
+  </g>
+</g>
+<g transform="translate(423,158)">
+  <rect width="407" height="142" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="20" y="33" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">Database</text>
+  <g transform="translate(20,52)">
+    <rect width="65" height="30" rx="8" fill="#173d27" stroke="#25603d"/>
+    <text x="32.5" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6fe58d">MySQL</text>
+  </g>
+  <g transform="translate(95,52)">
+    <rect width="72" height="30" rx="8" fill="#173d27" stroke="#25603d"/>
+    <text x="36" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6fe58d">SQLite</text>
+  </g>
+  <g transform="translate(177,52)">
+    <rect width="206" height="30" rx="8" fill="#173d27" stroke="#25603d"/>
+    <text x="103" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#6fe58d">Relational Schema Design</text>
+  </g>
+</g>
+<g transform="translate(0,316)">
+  <rect width="407" height="102" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="20" y="33" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">Run</text>
+  <g transform="translate(20,52)">
+    <rect width="72" height="30" rx="8" fill="#52290f" stroke="#7a3f18"/>
+    <text x="36" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#ffad66">Docker</text>
+  </g>
+  <g transform="translate(102,52)">
+    <rect width="132" height="30" rx="8" fill="#52290f" stroke="#7a3f18"/>
+    <text x="66" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#ffad66">Docker Compose</text>
+  </g>
+</g>
+<g transform="translate(423,316)">
+  <rect width="407" height="102" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="20" y="33" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">Tools</text>
+  <g transform="translate(20,52)">
+    <rect width="50" height="30" rx="8" fill="#272d36" stroke="#39414c"/>
+    <text x="25" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#c9d1d9">Git</text>
+  </g>
+  <g transform="translate(80,52)">
+    <rect width="72" height="30" rx="8" fill="#272d36" stroke="#39414c"/>
+    <text x="36" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#c9d1d9">GitHub</text>
+  </g>
+  <g transform="translate(162,52)">
+    <rect width="80" height="30" rx="8" fill="#272d36" stroke="#39414c"/>
+    <text x="40" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#c9d1d9">VS Code</text>
+  </g>
+</g>
+</svg>
