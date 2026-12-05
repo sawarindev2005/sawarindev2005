@@ -1,6 +1,5 @@
 <img src="assets/banner.svg" alt="Sawarin Denmani, Aspiring Backend Developer" width="100%" />
 
-<br>
 
 ## About Me
 
@@ -10,7 +9,6 @@ I'm interested in Software Engineering. I love solving problems, learning new te
 
 I'm looking for the opportunity to learn from experienced developers, contribute to real-world projects, and grow into a capable Software Engineer.
 
-<br>
 
 ## Tech Stack
 
