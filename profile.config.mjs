@@ -5,6 +5,15 @@ export default {
   title: "Enjoys solving problems and building things with code.",
   school: "Computer Science, Songkhla Rajabhat University",
   tagline: "Backend  /  REST APIs  /  Database Design",
+  githubUser: "sawarindev2005",
+  projects: [
+    { name: "Songkhla_SOS", language: "JavaScript", stars: 1 },
+    { name: "reservation-calendar-marada", language: "JavaScript" },
+    { name: "car-booking", language: "Java" },
+    { name: "Halal-Stocks", language: "TypeScript" },
+    { name: "my-java-mini-project", language: "Java" },
+    { name: "DisciplineBoard", language: "TypeScript" },
+  ],
   categories: [
     { title: "Languages", color: "blue", items: ["JavaScript", "SQL", "Java", "Python", "C"] },
     { title: "Backend", color: "purple", items: ["Node.js", "Express.js", "REST API", "JWT", "bcrypt", "Spring Boot (basic)"] },

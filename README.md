@@ -12,6 +12,25 @@ I'm looking for the opportunity to learn from experienced developers, contribute
 
 <br>
 
+## Projects
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/sawarindev2005/Songkhla_SOS"><img src="assets/project-Songkhla_SOS.svg" alt="Songkhla_SOS" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/sawarindev2005/reservation-calendar-marada"><img src="assets/project-reservation-calendar-marada.svg" alt="reservation-calendar-marada" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/sawarindev2005/car-booking"><img src="assets/project-car-booking.svg" alt="car-booking" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/sawarindev2005/Halal-Stocks"><img src="assets/project-Halal-Stocks.svg" alt="Halal-Stocks" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/sawarindev2005/my-java-mini-project"><img src="assets/project-my-java-mini-project.svg" alt="my-java-mini-project" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/sawarindev2005/DisciplineBoard"><img src="assets/project-DisciplineBoard.svg" alt="DisciplineBoard" width="100%" /></a></td>
+  </tr>
+</table>
+
+<br>
+
 ## Tech Stack
 
 <img src="assets/skills.svg" alt="Tech stack" width="100%" />
