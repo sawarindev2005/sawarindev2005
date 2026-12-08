@@ -19,7 +19,7 @@ I'm looking for the opportunity to learn from experienced developers, contribute
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/sawarindev2005/car-booking"><img src="assets/project-car-booking.svg" alt="car-booking" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/sawarindev2005/Halal-Stocks"><img src="assets/project-Halal-Stocks.svg" alt="Halal-Stocks" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/sawarindev2005/Shariah-Stock-Watch"><img src="assets/project-Shariah-Stock-Watch.svg" alt="Shariah-Stock-Watch" width="100%" /></a></td>
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/sawarindev2005/my-java-mini-project"><img src="assets/project-my-java-mini-project.svg" alt="my-java-mini-project" width="100%" /></a></td>

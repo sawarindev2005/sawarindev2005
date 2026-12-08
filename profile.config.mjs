@@ -10,7 +10,7 @@ export default {
     { name: "Songkhla_SOS", language: "JavaScript", stars: 1 },
     { name: "reservation-calendar-marada", language: "JavaScript" },
     { name: "car-booking", language: "Java" },
-    { name: "Halal-Stocks", language: "TypeScript" },
+    { name: "Shariah-Stock-Watch", language: "TypeScript" },
     { name: "my-java-mini-project", language: "Java" },
     { name: "DisciplineBoard", language: "TypeScript" },
   ],
