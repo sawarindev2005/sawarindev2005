@@ -1,51 +1,33 @@
-<img src="assets/banner.svg" alt="Sawarin Denmani, Aspiring Backend Developer" width="100%" />
-
-
-## About Me
-
-I'm interested in Software Engineering. I love solving problems, learning new technologies, and improving my programming skills by building projects and working with others.
-
-## My Goals
-
-I'm looking for the opportunity to learn from experienced developers, contribute to real-world projects, and grow into a capable Software Engineer.
-
+<img src="assets/banner.svg" alt="Sawarin Denmani. Enjoys solving problems and building things with code. Computer Science, Songkhla Rajabhat University" width="100%" />
 
 ## Projects
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/sawarindev2005/Songkhla_SOS"><img src="assets/project-Songkhla_SOS.svg" alt="Songkhla_SOS" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/sawarindev2005/reservation-calendar-marada"><img src="assets/project-reservation-calendar-marada.svg" alt="reservation-calendar-marada" width="100%" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/sawarindev2005/car-booking"><img src="assets/project-car-booking.svg" alt="car-booking" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/sawarindev2005/Shariah-Stock-Watch"><img src="assets/project-Shariah-Stock-Watch.svg" alt="Shariah-Stock-Watch" width="100%" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/sawarindev2005/my-java-mini-project"><img src="assets/project-my-java-mini-project.svg" alt="my-java-mini-project" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/sawarindev2005/DisciplineBoard"><img src="assets/project-DisciplineBoard.svg" alt="DisciplineBoard" width="100%" /></a></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/card-myora.webp" width="400" alt="Myora: A Thai workout app built around a 3D muscle model you can rotate, zoom and tap. Tap muscles to build a workout from 51 exercises. Works offline, signing in is optional. Suggests the next target from sets you logged. GPS distance for running, walking and cycling." />
+  <img src="assets/card-myora-screens.webp" width="400" alt="Three Myora screens: today's workout, muscles selected on the 3D body, and a push-up guide" />
+  <a href="https://github.com/sawarindev2005/ai-game-lab"><img src="assets/card-ai-game-lab.webp" width="400" alt="AI Game Lab: A class website I use to teach younger students how to make games with AI. 8 sample games to play before making their own. Students submit finished games through a form. Pixel art and 8-bit sound made entirely in code. Live at aigamelab-th.vercel.app." /></a>
+  <a href="https://aigamelab-th.vercel.app"><img src="assets/card-ai-game-lab-screens.webp" width="400" alt="AI Game Lab home page and game list. Opens the live site." /></a>
+  <a href="https://github.com/sawarindev2005/Songkhla_SOS"><img src="assets/card-songkhla-sos.webp" width="400" alt="Songkhla SOS: Flood relief system for Hat Yai: request help, find shelters and assign rescue teams. Role-based access for 4 user types with JWT. Public map API never returns callers' phone numbers." /></a>
+  <a href="https://github.com/sawarindev2005/car-booking"><img src="assets/card-car-booking.webp" width="400" alt="Car Rental Booking: Online car rental with bookings, payment slip approval, reviews and revenue reports. Row locking prevents double bookings. 123 backend tests on a real MySQL database." /></a>
+  <a href="https://github.com/sawarindev2005/Shariah-Stock-Watch"><img src="assets/card-shariah-stock-watch.webp" width="400" alt="Shariah Stock Watch: Market heatmap, prices and candlestick charts for Shariah-screened Thai and US stocks. Price alerts sent by Discord bot. Daily news digest summarized by AI." /></a>
+  <a href="https://github.com/sawarindev2005/DisciplineBoard"><img src="assets/card-discipline-board.webp" width="400" alt="Discipline Board: Records absence, leave and lateness, then scores and ranks employees automatically. Admins can change the scoring rules. Tests on both backend and frontend." /></a>
+  <a href="https://www.roblox.com/games/127374011823205/Fuji-Snow-Hangout"><img src="assets/card-fuji-snow.webp" width="400" alt="Fuji Snow Hangout: A snowy Japanese village under Mt. Fuji and the aurora, made for relaxing with friends. Shared music, rideable deer and photo mode. 6 table games to play together. Day and night cycle, up to 30 players. Scripted in Luau with AI assistance." /></a>
+  <a href="https://www.roblox.com/games/127374011823205/Fuji-Snow-Hangout"><img src="assets/card-fuji-snow-screens.webp" width="400" alt="My Roblox avatar waving beside a deer, with Mt. Fuji, a red pagoda and the aurora behind. Opens the game page." /></a>
+</p>
 
-<br>
+**More projects:** [Reservation Calendar](https://github.com/sawarindev2005/reservation-calendar-marada), a restaurant table booking system with React, Express and MySQL · [Java Mini Project](https://github.com/sawarindev2005/my-java-mini-project), a Java Swing desktop app from class
+
+<sub>Screenshots use sample data, including the stock prices and daily changes. Myora's 3D model is adapted from <a href="https://github.com/robin38n/human-muscle-rig">human-muscle-rig</a> © 2026 Robin Neubauer, based on BodyParts3D © The Database Center for Life Science, both CC BY 4.0. Map © OpenStreetMap contributors. Car photos from Wikimedia Commons, credited in the app.</sub>
 
 ## Tech Stack
 
 <img src="assets/skills.svg" alt="Tech stack" width="100%" />
 
-<br>
+## About Me
 
-## Highlight: Songkhla SOS
+I like building things people can actually use: a flood relief system with a team of five, a workout app with a 3D muscle model, and a website for teaching younger students to make games with AI.
 
-A flood relief and dispatch system built by a team of 5, where I was responsible for the **backend API and database**.
-
-- Role-based access for 4 user types using JWT
-- Sensitive fields such as phone numbers are masked at the API level, not just hidden in the UI
-- Secured with bcrypt, login rate limiting, and Helmet
-
-More projects are in the pinned repositories above.
-
-<br>
+I work mostly on backend APIs and databases, and I want to learn from experienced developers on real projects.
 
 ## Contact
 
