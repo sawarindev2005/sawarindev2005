@@ -1,9 +1,13 @@
 // Andromeda theme: colours and star drawings shared by generate.mjs and cards.mjs
-export const theme = {
-  card: "#1b1440", cardEnd: "#0c0922", glow: "#6d3fb0", line: "#3a2f6b",
-  banner: "#0b0820", bannerEnd: "#1f1450",
-  title: "#fff8ec", text: "#cbc1e6", accent: "#ffc680", chip: "#b79bff",
-};
+// The banner looks the same in both GitHub modes
+export const banner = { from: "#0b0820", to: "#1f1450", line: "#3a2f6b", title: "#fff8ec", text: "#cbc1e6", accent: "#ffc680" };
+
+// Cards stay quiet so the screenshots stand out. GitHub shows the set that matches the visitor's mode;
+// the light files end in "-light".
+export const cardThemes = [
+  { suffix: "", card: "#15131f", cardEnd: "#110f19", line: "#2a2738", title: "#fff8ec", text: "#b9b4c9", accent: "#ffc680", chip: "#a7a0bd", frame: "#2a2738", shadow: 0.3 },
+  { suffix: "-light", card: "#ffffff", cardEnd: "#f8f7fc", line: "#dcd8e8", title: "#1f1a2e", text: "#565068", accent: "#6b46b8", chip: "#6f6690", frame: "#ffffff", shadow: 0.07 },
+];
 const STAR_COLORS = ["#ffffff", "#ffe3b8", "#c9c4ff"];
 const GALAXY_COLORS = ["#fff3d8", "#ffcf94", "#e79ac0", "#a685f5", "#6f8dff"]; // core to edge
 

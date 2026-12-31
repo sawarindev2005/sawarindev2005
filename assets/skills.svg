@@ -1,135 +1,128 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="830" height="418" viewBox="0 0 830 418" role="img" aria-label="Tech stack">
 <defs>
-  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1440"/><stop offset="1" stop-color="#0c0922"/></linearGradient>
-  <radialGradient id="glow" cx="1" cy="0" r="0.8"><stop offset="0" stop-color="#6d3fb0" stop-opacity="0.55"/><stop offset="1" stop-color="#6d3fb0" stop-opacity="0"/></radialGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15131f"/><stop offset="1" stop-color="#110f19"/></linearGradient>
 </defs>
 <g transform="translate(0,0)">
-  <rect width="407" height="142" rx="12" fill="url(#card)" stroke="#3a2f6b"/>
-  <rect width="407" height="142" rx="12" fill="url(#glow)"/>
+  <rect width="407" height="142" rx="12" fill="url(#card)" stroke="#2a2738"/>
   <text x="20" y="33" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#ffc680">Languages</text>
   <g transform="translate(20,52)">
-    <rect width="102" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="102" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="51" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">JavaScript</text>
   </g>
   <g transform="translate(132,52)">
-    <rect width="50" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="50" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="25" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">SQL</text>
   </g>
   <g transform="translate(192,52)">
-    <rect width="58" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="58" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="29" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">Java</text>
   </g>
   <g transform="translate(260,52)">
-    <rect width="72" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="72" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="36" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">Python</text>
   </g>
   <g transform="translate(342,52)">
-    <rect width="35" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="35" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="17.5" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">C</text>
   </g>
 </g>
 <g transform="translate(423,0)">
-  <rect width="407" height="142" rx="12" fill="url(#card)" stroke="#3a2f6b"/>
-  <rect width="407" height="142" rx="12" fill="url(#glow)"/>
+  <rect width="407" height="142" rx="12" fill="url(#card)" stroke="#2a2738"/>
   <text x="20" y="33" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#ffc680">Backend</text>
   <g transform="translate(20,52)">
-    <rect width="80" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="80" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="40" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">Node.js</text>
   </g>
   <g transform="translate(110,52)">
-    <rect width="102" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="102" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="51" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">Express.js</text>
   </g>
   <g transform="translate(222,52)">
-    <rect width="87" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="87" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="43.5" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">REST API</text>
   </g>
   <g transform="translate(319,52)">
-    <rect width="50" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="50" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="25" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">JWT</text>
   </g>
   <g transform="translate(20,92)">
-    <rect width="72" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="72" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="36" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">bcrypt</text>
   </g>
   <g transform="translate(102,92)">
-    <rect width="169" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="169" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="84.5" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">Spring Boot (basic)</text>
   </g>
 </g>
 <g transform="translate(0,158)">
-  <rect width="407" height="142" rx="12" fill="url(#card)" stroke="#3a2f6b"/>
-  <rect width="407" height="142" rx="12" fill="url(#glow)"/>
+  <rect width="407" height="142" rx="12" fill="url(#card)" stroke="#2a2738"/>
   <text x="20" y="33" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#ffc680">Frontend</text>
   <g transform="translate(20,52)">
-    <rect width="65" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="65" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="32.5" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">React</text>
   </g>
   <g transform="translate(95,52)">
-    <rect width="80" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="80" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="40" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">Next.js</text>
   </g>
   <g transform="translate(185,52)">
-    <rect width="58" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="58" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="29" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">Vite</text>
   </g>
   <g transform="translate(253,52)">
-    <rect width="117" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="117" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="58.5" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">Tailwind CSS</text>
   </g>
   <g transform="translate(20,92)">
-    <rect width="65" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="65" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="32.5" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">HTML5</text>
   </g>
   <g transform="translate(95,92)">
-    <rect width="58" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="58" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="29" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">CSS3</text>
   </g>
 </g>
 <g transform="translate(423,158)">
-  <rect width="407" height="142" rx="12" fill="url(#card)" stroke="#3a2f6b"/>
-  <rect width="407" height="142" rx="12" fill="url(#glow)"/>
+  <rect width="407" height="142" rx="12" fill="url(#card)" stroke="#2a2738"/>
   <text x="20" y="33" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#ffc680">Database</text>
   <g transform="translate(20,52)">
-    <rect width="65" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="65" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="32.5" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">MySQL</text>
   </g>
   <g transform="translate(95,52)">
-    <rect width="72" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="72" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="36" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">SQLite</text>
   </g>
   <g transform="translate(177,52)">
-    <rect width="206" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="206" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="103" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">Relational Schema Design</text>
   </g>
 </g>
 <g transform="translate(0,316)">
-  <rect width="407" height="102" rx="12" fill="url(#card)" stroke="#3a2f6b"/>
-  <rect width="407" height="102" rx="12" fill="url(#glow)"/>
+  <rect width="407" height="102" rx="12" fill="url(#card)" stroke="#2a2738"/>
   <text x="20" y="33" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#ffc680">Run</text>
   <g transform="translate(20,52)">
-    <rect width="72" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="72" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="36" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">Docker</text>
   </g>
   <g transform="translate(102,52)">
-    <rect width="132" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="132" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="66" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">Docker Compose</text>
   </g>
 </g>
 <g transform="translate(423,316)">
-  <rect width="407" height="102" rx="12" fill="url(#card)" stroke="#3a2f6b"/>
-  <rect width="407" height="102" rx="12" fill="url(#glow)"/>
+  <rect width="407" height="102" rx="12" fill="url(#card)" stroke="#2a2738"/>
   <text x="20" y="33" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#ffc680">Tools</text>
   <g transform="translate(20,52)">
-    <rect width="50" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="50" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="25" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">Git</text>
   </g>
   <g transform="translate(80,52)">
-    <rect width="72" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="72" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="36" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">GitHub</text>
   </g>
   <g transform="translate(162,52)">
-    <rect width="80" height="30" rx="8" fill="#b79bff" fill-opacity="0.13" stroke="#b79bff" stroke-opacity="0.38"/>
+    <rect width="80" height="30" rx="8" fill="#a7a0bd" fill-opacity="0.08" stroke="#a7a0bd" stroke-opacity="0.24"/>
     <text x="40" y="20" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fff8ec">VS Code</text>
   </g>
 </g>
